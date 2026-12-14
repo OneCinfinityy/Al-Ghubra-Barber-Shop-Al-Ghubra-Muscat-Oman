@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al Ghubra Barber Shop | Barber &amp; Grooming in Al Ghubra, Muscat, Oman</title>
+  <meta name="description" content="Al Ghubra Barber Shop in Al Ghubra, Muscat, Oman. Precision haircuts, clean skin fades, beard sculpting, hot towel shaves, grooming packages, and easy mobile appointment requests." />
+  <meta name="keywords" content="Al Ghubra Barber Shop, Barber Shop Al Ghubra, Grooming Muscat Oman, Haircut and Beard Trim Al Ghubra, Hot Towel Shave Muscat" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Al Ghubra Barber Shop | Al Ghubra, Muscat, Oman" />
+  <meta property="og:description" content="Precision haircuts, skin fades, beard sculpting, hot towel shaves, and grooming packages in Al Ghubra, Muscat, Oman." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_OM" />
+
+  <!-- Local SEO JSON-LD BarberShop Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Al Ghubra Barber Shop",
+    "description": "Precision haircuts, skin fades, beard sculpting, hot towel shaves, and grooming packages in Al Ghubra, Muscat, Oman.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Al Ghubra",
+      "addressLocality": "Muscat",
+      "addressCountry": "OM"
+    },
+    "areaServed": "Al Ghubra, Muscat, Oman",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            slateBay: {
+              950: '#090c11',
+              900: '#10151e',
+              800: '#18202c',
+              700: '#232e3f',
+            },
+            bronze: {
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#f59e0b',
+              500: '#d97706',
+              600: '#b45309',
+              700: '#92400e',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1250px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+      will-change: transform;
+    }
+
+    .tilt-layer-mid {
+      transform: translateZ(24px);
+    }
+
+    .tilt-layer-top {
+      transform: translateZ(46px);
+    }
+
+    /* Glassmorphic Slate Surface */
+    .glass-slate {
+      background: rgba(24, 32, 44, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(245, 158, 11, 0.18);
+    }
+
+    /* Ambient Warm Bronze/Amber Glow */
+    .bronze-aura {
+      background: radial-gradient(circle at 50% 50%, rgba(217, 119, 6, 0.2), rgba(9, 12, 17, 0) 70%);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slateBay-950 text-slate-100 font-sans antialiased selection:bg-bronze-400 selection:text-slateBay-950 overflow-x-hidden">
+
+  <!-- Ambient Background Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -right-28 w-[560px] h-[560px] rounded-full bronze-aura"></div>
+    <div class="absolute top-1/2 -left-44 w-[500px] h-[500px] rounded-full bronze-aura opacity-75"></div>
+  </div>
+
+  <!-- 1. Sticky Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slateBay-950/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-3">
+        <!-- Brand Name & Emblem -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-bronze-200 via-bronze-400 to-bronze-600 flex items-center justify-center shadow-lg shadow-amber-600/25 shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-slateBay-950" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243 4.243 3 3 0 004.243 4.243z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-white truncate">
+              Al Ghubra Barber Shop
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-bronze-300 truncate">
+              Al Ghubra • Muscat, Oman
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300 shrink-0" aria-label="Primary Navigation">
+          <a href="#services" class="hover:text-bronze-300 transition-colors">Services &amp; Packages</a>
+          <a href="#why-visit" class="hover:text-bronze-300 transition-colors">Why Visit</a>
+          <a href="#location-hours" class="hover:text-bronze-300 transition-colors">Al Ghubra &amp; Hours</a>
+          <a href="#book-visit" class="hover:text-bronze-300 transition-colors">Book Visit</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="#book-visit" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-bronze-200 via-bronze-400 to-bronze-500 text-slateBay-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-amber-500/25 hover:brightness-110 active:scale-[0.98] transition-all">
+            <span>Book Appointment</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-slateBay-800 border border-white/10 text-slate-200 hover:text-bronze-300 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-white/10 space-y-2">
+        <a href="#services" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slateBay-800 hover:text-bronze-300">Services &amp; Packages</a>
+        <a href="#why-visit" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slateBay-800 hover:text-bronze-300">Why Visit</a>
+        <a href="#location-hours" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slateBay-800 hover:text-bronze-300">Al Ghubra &amp; Hours</a>
+        <a href="#book-visit" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slateBay-800 hover:text-bronze-300">Book Visit</a>
+        <a href="#book-visit" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-bronze-200 via-bronze-400 to-bronze-500 text-slateBay-950 font-extrabold text-sm">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Grooming Pass Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-slate text-xs sm:text-sm font-bold text-bronze-200">
+              <span class="w-2 h-2 rounded-full bg-bronze-400 animate-ping"></span>
+              <span>Al Ghubra • Muscat, Oman</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.07]">
+              Clean Fades, Crisp Beards &amp; Classic Care at <span class="text-transparent bg-clip-text bg-gradient-to-r from-bronze-200 via-bronze-400 to-bronze-600">Al Ghubra Barber Shop</span> in Muscat.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+              Located in <strong class="text-white font-semibold">Al Ghubra, Muscat, Oman</strong>, <strong class="text-white font-semibold">Al Ghubra Barber Shop</strong> offers sharp haircuts, smooth fades, detailed beard sculpting, warm towel shaves, and convenient appointment requests right from your phone.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#book-visit" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-bronze-200 via-bronze-400 to-bronze-500 text-slateBay-950 font-extrabold text-base shadow-xl shadow-amber-500/25 hover:brightness-110 active:scale-[0.99] transition-all">
+                <span>Book Your Chair</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#services" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-slate text-white font-bold text-base hover:border-bronze-400/50 transition-all">
+                <span>Explore Packages</span>
+              </a>
+            </div>
+
+            <!-- Shop Highlights -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-bronze-300">Sharp</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Fades &amp; Scissor Cuts</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-white">Clean</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Sanitized Station</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-bronze-300">Easy</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Slot Booking Online</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Grooming Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-slateBay-800 via-slateBay-900 to-slateBay-950 border border-bronze-400/30 shadow-2xl shadow-black/80">
+
+              <!-- Top Floating 3D Layer -->
+              <div class="tilt-layer-top flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-bronze-500/20 border border-bronze-400/35 text-bronze-200 text-xs font-extrabold uppercase tracking-wider">
+                  Chair Menu Highlights
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-bronze-600/25 border border-bronze-500/35 text-bronze-300 text-xs font-bold">
+                  Al Ghubra
+                </span>
+              </div>
+
+              <!-- Mid 3D Floating Crisp Light Contrast Card -->
+              <div class="tilt-layer-mid rounded-2xl bg-slate-50 text-slateBay-950 p-5 sm:p-6 shadow-2xl border border-amber-100">
+                <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+                  <div>
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-bronze-700">Al Ghubra • Muscat</p>
+                    <h2 class="text-xl font-black text-slateBay-950 mt-0.5">Grooming Packages</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-slateBay-950 text-bronze-300 flex items-center justify-center shrink-0 shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Layered Package Highlights -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-slateBay-950">Classic Cut &amp; Skin Fade</p>
+                      <p class="text-xs text-slate-600">Smooth blends, crisp edges &amp; tailored styling</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-bronze-700">Hair</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-slateBay-950">Beard Trim &amp; Hot Towel</p>
+                      <p class="text-xs text-slate-600">Precision shaping, warm steam compress &amp; oil care</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-bronze-700">Beard</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-slateBay-950">Executive Grooming Combo</p>
+                      <p class="text-xs text-slate-600">Haircut, beard lineup &amp; refreshing towel finish</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-slateBay-950 text-bronze-200">Combo</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-bold text-slate-600">
+                  <span>Muscat, Oman</span>
+                  <a href="#book-visit" class="text-bronze-700 hover:text-slateBay-950 underline underline-offset-4">Book Slot &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Base Layer Footer Strip -->
+              <div class="mt-5 flex items-center justify-between text-xs text-slate-400 px-1">
+                <span>Daily Barber &amp; Grooming</span>
+                <span class="text-bronze-300 font-bold">Mobile Ready</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Barber & Grooming Service Packages Section -->
+    <section id="services" class="py-16 sm:py-24 border-t border-white/10 bg-slateBay-900/65">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-bronze-300">Services &amp; Packages</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">
+            Grooming Packages Built for Everyday Polish
+          </h2>
+          <p class="text-slate-300 mt-3 text-base sm:text-lg">
+            Choose individual cuts, beard grooming, or a complete combo at <strong class="text-white">Al Ghubra Barber Shop</strong> in Muscat.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          <!-- Package 1 -->
+          <article class="tilt-card reveal rounded-3xl glass-slate p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-bronze-200 to-bronze-600 text-slateBay-950 flex items-center justify-center shadow-lg shadow-amber-600/20 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-bronze-300">Haircuts &amp; Fades</span>
+              <h3 class="text-2xl font-black text-white mt-1">Cut &amp; Fade Package</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Clean fades, tapers, and classic haircuts shaped carefully for sharp outlines and easy day-to-day styling.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Skin fades, mid fades &amp; scissor trims</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Clean temple, ear &amp; neckline finish</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Styling finish suited to your hair type</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#book-visit" class="inline-flex items-center gap-2 text-sm font-extrabold text-bronze-300 hover:text-bronze-200">
+                <span>Select Cut &amp; Fade</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Package 2 -->
+          <article class="tilt-card reveal rounded-3xl glass-slate p-7 sm:p-8 shadow-2xl border-2 border-bronze-400/50 flex flex-col justify-between relative">
+            <div class="tilt-layer-top absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-bronze-200 via-bronze-400 to-bronze-500 text-slateBay-950 text-xs font-extrabold uppercase tracking-wider shadow-md">
+              Complete Combo
+            </div>
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-slateBay-950 border border-bronze-400/40 text-bronze-300 flex items-center justify-center shadow-lg mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-bronze-300">Hair + Beard + Towel</span>
+              <h3 class="text-2xl font-black text-white mt-1">Full Grooming Package</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                A complete grooming session pairing your preferred haircut with beard sculpting, hot towel comfort, and conditioning care.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Full haircut + beard trim &amp; sharp lineup</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Warm steam towel &amp; soothing finish</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Beard oil conditioning for soft control</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#book-visit" class="inline-flex items-center gap-2 text-sm font-extrabold text-bronze-300 hover:text-bronze-200">
+                <span>Select Full Package</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Package 3 -->
+          <article class="tilt-card reveal rounded-3xl glass-slate p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-bronze-200 to-bronze-600 text-slateBay-950 flex items-center justify-center shadow-lg shadow-amber-600/20 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-bronze-300">Beard &amp; Express Care</span>
+              <h3 class="text-2xl font-black text-white mt-1">Beard &amp; Shave Ritual</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Focused beard maintenance, clean razor lines, and hot towel relaxation for keeping your look sharp between full haircuts.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Beard shaping, length balance &amp; detailing</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Hot towel wrap &amp; skin-friendly finish</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-bronze-400"></span><span>Quick appointment windows in Al Ghubra</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#book-visit" class="inline-flex items-center gap-2 text-sm font-extrabold text-bronze-300 hover:text-bronze-200">
+                <span>Select Beard Ritual</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why Visit + Al Ghubra / Muscat Location & Hours -->
+    <section id="why-visit" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-slate p-8 sm:p-12 lg:p-14 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-bronze-500/20 border border-bronze-400/35 text-bronze-200 text-xs font-extrabold uppercase tracking-wider">
+                Al Ghubra • Muscat, Oman
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight">
+                Convenient Grooming in Al Ghubra with Fast Mobile Booking
+              </h2>
+              <p class="text-slate-300 text-base leading-relaxed">
+                When residents and visitors across <strong class="text-white">Al Ghubra</strong> and <strong class="text-white">Muscat, Oman</strong> look for a dependable barber, they want clear services, clean surroundings, and an easy way to request a chair time from their phone.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-slateBay-950/80 border border-white/10">
+                  <p class="text-bronze-300 font-extrabold text-sm">Al Ghubra Neighborhood</p>
+                  <p class="text-xs text-slate-300 mt-1">Easy access for daily and weekend grooming in Muscat.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slateBay-950/80 border border-white/10">
+                  <p class="text-bronze-300 font-extrabold text-sm">Clear Package Choices</p>
+                  <p class="text-xs text-slate-300 mt-1">Pick cuts, beard sculpting, or combos before you walk in.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slateBay-950/80 border border-white/10">
+                  <p class="text-bronze-300 font-extrabold text-sm">Clean &amp; Welcoming Space</p>
+                  <p class="text-xs text-slate-300 mt-1">Focused on neatness, comfort, and attentive service.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slateBay-950/80 border border-white/10">
+                  <p class="text-bronze-300 font-extrabold text-sm">Instant Slot Requests</p>
+                  <p class="text-xs text-slate-300 mt-1">Submit your preferred time window in seconds on mobile.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Muscat Location Details & Hours Card -->
+            <div id="location-hours" class="lg:col-span-6">
+              <div class="rounded-2xl bg-slateBay-950/90 border border-white/10 p-6 sm:p-8 space-y-5">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="text-lg font-extrabold text-white">Location &amp; Opening Hours</h3>
+                    <p class="text-xs text-slate-400 mt-0.5">Al Ghubra Barber Shop • Al Ghubra, Muscat, Oman</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-bronze-500/20 text-bronze-200 text-xs font-extrabold">Al Ghubra</span>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-slateBay-900 border border-white/5">
+                    <span class="font-bold text-white">Saturday – Thursday</span>
+                    <span class="font-extrabold text-bronze-300">9:30 AM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-slateBay-900 border border-white/5">
+                    <span class="font-bold text-white">Friday</span>
+                    <span class="font-extrabold text-bronze-300">2:00 PM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-slateBay-900 border border-white/5">
+                    <span class="font-bold text-white">Area</span>
+                    <span class="font-extrabold text-slate-200">Al Ghubra, Muscat, Oman</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-bronze-500/10 border border-bronze-400/25 flex items-center justify-between gap-4">
+                  <p class="text-xs sm:text-sm text-slate-200 font-medium">
+                    Need a chair in Al Ghubra today or this week?
+                  </p>
+                  <a href="#book-visit" class="shrink-0 px-4 py-2 rounded-xl bg-bronze-400 text-slateBay-950 font-extrabold text-xs hover:bg-bronze-300 transition-colors">
+                    Book Slot
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Appointment Inquiry Form with Confirmation State -->
+    <section id="book-visit" class="py-16 sm:py-24 border-t border-white/10 bg-slateBay-900/55">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-5 reveal">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-bronze-300">Appointment Desk</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white">
+              Request an Appointment in Al Ghubra
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Choose your grooming package and preferred time slot in Al Ghubra, Muscat. Complete the form below to see instant confirmation feedback.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-slate-50 text-slateBay-950 p-6 sm:p-10 shadow-2xl border border-white">
+              <form id="ghubra-booking-form" class="space-y-5" novalidate>
+                <div class="border-b border-slate-200 pb-4">
+                  <h3 class="text-2xl font-black text-slateBay-950">Appointment Inquiry Form</h3>
+                  <p class="text-sm text-slate-500 mt-1">Al Ghubra Barber Shop • Al Ghubra, Muscat, Oman</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="visitor-name" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="visitor-name" name="fullName" required placeholder="e.g. Salim Al Rawahi" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateBay-950 text-sm focus:outline-none focus:ring-2 focus:ring-bronze-500" />
+                  </div>
+                  <div>
+                    <label for="visitor-phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="visitor-phone" name="phoneNumber" required placeholder="e.g. +968 9947 2628" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateBay-950 text-sm focus:outline-none focus:ring-2 focus:ring-bronze-500" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="visitor-package" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Grooming Package</label>
+                    <select id="visitor-package" name="packageSelection" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateBay-950 text-sm focus:outline-none focus:ring-2 focus:ring-bronze-500">
+                      <option value="Cut & Fade Package">Cut &amp; Fade Package</option>
+                      <option value="Full Grooming Package">Full Grooming Package</option>
+                      <option value="Beard & Shave Ritual">Beard &amp; Shave Ritual</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="visitor-window" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Time Window</label>
+                    <select id="visitor-window" name="timeWindow" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateBay-950 text-sm focus:outline-none focus:ring-2 focus:ring-bronze-500">
+                      <option value="Morning (9:30 AM – 12:30 PM)">Morning (9:30 AM – 12:30 PM)</option>
+                      <option value="Afternoon (1:00 PM – 5:30 PM)">Afternoon (1:00 PM – 5:30 PM)</option>
+                      <option value="Evening (6:00 PM – 10:30 PM)">Evening (6:00 PM – 10:30 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="visitor-notes" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Style Notes or Preferred Day</label>
+                  <textarea id="visitor-notes" name="notes" rows="3" placeholder="Share your preferred day, fade style, or beard notes..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateBay-950 text-sm focus:outline-none focus:ring-2 focus:ring-bronze-500"></textarea>
+                </div>
+
+                <p id="ghubra-form-error" class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please enter your full name and phone/WhatsApp number before submitting.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-bronze-200 via-bronze-400 to-bronze-500 hover:brightness-105 text-slateBay-950 font-black text-base shadow-lg shadow-amber-500/25 transition-all">
+                  Submit Appointment Inquiry
+                </button>
+              </form>
+
+              <div id="ghubra-form-confirmation" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-amber-100 text-bronze-700 flex items-center justify-center mx-auto">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-bronze-700 text-xs font-extrabold uppercase tracking-wider">
+                    Inquiry Confirmed • Al Ghubra, Muscat
+                  </span>
+                  <h3 class="text-2xl font-black text-slateBay-950">Confirmed, <span id="confirmed-visitor-name">Guest</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your inquiry for <strong id="confirmed-visitor-package" class="text-slateBay-950">Cut &amp; Fade Package</strong> (<span id="confirmed-visitor-window" class="font-semibold text-slateBay-950">Morning</span>) has been recorded for <strong class="text-slateBay-950">Al Ghubra Barber Shop</strong> in Al Ghubra, Muscat.
+                  </p>
+                </div>
+                <button id="ghubra-reset-btn" type="button" class="px-6 py-3 rounded-xl bg-slateBay-950 text-white text-sm font-extrabold hover:bg-slateBay-800 transition-colors">
+                  Send Another Inquiry
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer with Single-Line Credit -->
+  <footer class="border-t border-white/10 bg-slateBay-950 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        <div>
+          <span class="text-xl font-black text-white tracking-tight">Al Ghubra Barber Shop</span>
+          <p class="text-sm text-slate-400 mt-1.5">
+            Al Ghubra, Muscat, Sultanate of Oman
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm font-semibold text-slate-300">
+          <a href="#services" class="hover:text-bronze-300 transition-colors">Services &amp; Packages</a>
+          <a href="#why-visit" class="hover:text-bronze-300 transition-colors">Why Visit</a>
+          <a href="#location-hours" class="hover:text-bronze-300 transition-colors">Al Ghubra &amp; Hours</a>
+          <a href="#book-visit" class="hover:text-bronze-300 transition-colors">Book Visit</a>
+        </div>
+      </div>
+
+      <!-- Bottom-Most Line Containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-400">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const rotateX = (((e.clientY - rect.top) - rect.height / 2) / (rect.height / 2)) * -5;
+          const rotateY = (((e.clientX - rect.left) - rect.width / 2) / (rect.width / 2)) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      const form = document.getElementById('ghubra-booking-form');
+      const confirmation = document.getElementById('ghubra-form-confirmation');
+      const errorMsg = document.getElementById('ghubra-form-error');
+      const resetBtn = document.getElementById('ghubra-reset-btn');
+
+      if (form && confirmation) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('visitor-name').value.trim();
+          const phoneVal = document.getElementById('visitor-phone').value.trim();
+          const packageVal = document.getElementById('visitor-package').value;
+          const windowVal = document.getElementById('visitor-window').value;
+
+          if (!nameVal || !phoneVal) {
+            errorMsg.classList.remove('hidden');
+            return;
+          }
+          errorMsg.classList.add('hidden');
+          document.getElementById('confirmed-visitor-name').textContent = nameVal;
+          document.getElementById('confirmed-visitor-package').textContent = packageVal;
+          document.getElementById('confirmed-visitor-window').textContent = windowVal;
+
+          form.classList.add('hidden');
+          confirmation.classList.remove('hidden');
+        });
+      }
+
+      if (resetBtn && form && confirmation) {
+        resetBtn.addEventListener('click', () => {
+          form.reset();
+          confirmation.classList.add('hidden');
+          form.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
